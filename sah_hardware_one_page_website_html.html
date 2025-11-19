@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sah Hardware - Kedai Hardware Anda</title>
+  <meta name="description" content="Sah Hardware - Alat, perkakasan & aksesori dengan harga berpatutan. Hubungi kami untuk pesanan dan pembelian.">
+  <style>
+    :root{--brand:#0f766e;--accent:#06b6d4;--muted:#6b7280;--bg:#f8fafc}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;color:#0f172a;background:var(--bg);margin:0}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:2px solid rgba(0,0,0,0.06)}
+    h1{font-size:20px;margin:0}
+    nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;background:white;padding:28px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .hero h2{color:var(--brand);font-size:28px;margin:0 0 8px}
+    .cta{display:inline-block;margin-top:12px;padding:10px 16px;background:var(--brand);color:white;border-radius:8px;text-decoration:none;font-weight:700}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    .card{background:white;padding:14px;border-radius:10px;box-shadow:0 4px 12px rgba(2,6,23,0.05)}
+    .card img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+    .price{color:var(--brand);font-weight:800}
+
+    .about, .contact{margin-top:20px}
+    .contact .row{display:flex;gap:12px;flex-wrap:wrap}
+    .contact .box{flex:1;min-width:220px;background:white;padding:12px;border-radius:10px}
+
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}
+
+    @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.logo img{width:56px;height:56px}}
+    @media (max-width:600px){.grid{grid-template-columns:1fr}header{flex-direction:column;align-items:flex-start}nav{margin-top:8px}}
+
+    /* Small KPI meter style used in product cards */
+    .meter{height:8px;background:#eef2f7;border-radius:99px;overflow:hidden}
+    .meter > span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--brand));}
+
+    /* simple signature area */
+    .signature{display:flex;gap:12px;align-items:center;justify-content:flex-end;margin-top:12px}
+    .sig-line{width:200px;height:1px;background:rgba(0,0,0,0.06)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <!-- Ganti 'logo.png' dengan fail logo anda -->
+        <img src="logo.png" alt="Sah Hardware Logo" onerror="this.style.display='none'">
+        <div>
+          <h1>Sah Hardware</h1>
+          <div style="color:var(--muted);font-size:14px">Perkakasan, Alat & Keperluan Rumah</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#products">Produk</a>
+        <a href="#about">Tentang</a>
+        <a href="#contact">Hubungi</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h2>Selamat Datang ke Sah Hardware</h2>
+        <p style="color:var(--muted);margin:8px 0 0">Kami menyediakan barangan hardware seperti alat tangan, paip, skru, cat, dan aksesori pembinaan dengan harga kompetitif. Datang ke kedai kami atau hubungi untuk sebut harga dan tempahan.</p>
+        <a class="cta" href="#contact">Hubungi Sekarang</a>
+      </div>
+      <div style="text-align:right">
+        <!-- Ganti 'hero.jpg' dengan gambar kedai atau produk -->
+        <img src="hero.jpg" alt="Gambar kedai" style="max-width:320px;border-radius:10px;object-fit:cover;box-shadow:0 8px 30px rgba(2,6,23,0.06)">
+      </div>
+    </section>
+
+    <section id="products" class="about">
+      <h3 style="margin:0 0 12px">Produk Popular</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="product1.jpg" alt="Besi Y16">
+          <h4>Besi Y16</h4>
+          <div><span class="price">RM 28 / batang</span></div>
+          <p style="color:var(--muted);font-size:14px;margin:8px 0 10px">Kualiti standard untuk kegunaan pembinaan rumah & rangka.</p>
+          <div class="meter" title="Stok tersedia"><span style="width:70%"></span></div>
+        </article>
+
+        <article class="card">
+          <img src="product2.jpg" alt="Skru & Perkakasan">
+          <h4>Skru & Perkakasan</h4>
+          <div><span class="price">Mulai RM 0.30 / pcs</span></div>
+          <p style="color:var(--muted);font-size:14px;margin:8px 0 10px">Pelbagai saiz untuk kegunaan perabot & pembaikan.</p>
+          <div class="meter"><span style="width:90%"></span></div>
+        </article>
+
+        <article class="card">
+          <img src="product3.jpg" alt="Cat Tembok">
+          <h4>Cat Tembok</h4>
+          <div><span class="price">RM 85 / 4L</span></div>
+          <p style="color:var(--muted);font-size:14px;margin:8px 0 10px">Cat tahan lama, pelbagai warna tersedia. Khidmat campur warna disediakan.</p>
+          <div class="meter"><span style="width:55%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <h3>Tentang Kami</h3>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:10px">
+        <div class="card" style="flex:1;min-width:260px">
+          <h4>Sah Hardware</h4>
+          <p style="color:var(--muted);font-size:14px">Kedai keluarga yang menyediakan bahan binaan & alatan sejak 20XX. Kami komited pada kualiti, harga berpatutan dan perkhidmatan pantas.</p>
+        </div>
+
+        <div class="card" style="flex:1;min-width:260px">
+          <h4>Waktu Operasi</h4>
+          <p style="margin:6px 0;color:var(--muted)">Isnin - Sabtu: 8:30 pagi - 6:30 petang<br>Ahad: Tutup / Buka mengikut permintaan</p>
+          <h4>Alamat</h4>
+          <p style="margin:6px 0;color:var(--muted)">No. 12, Jalan Pasar, Tumpat, Kelantan</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h3>Hubungi Kami</h3>
+      <div class="row">
+        <div class="box">
+          <strong>Telefon</strong>
+          <p style="margin:8px 0;color:var(--muted)">+60 12-345 6789</p>
+
+          <strong>Email</strong>
+          <p style="margin:8px 0;color:var(--muted)"><a href="mailto:info@sahhardware.com">info@sahhardware.com</a></p>
+
+          <strong>WhatsApp</strong>
+          <p style="margin:8px 0;color:var(--muted)"><a href="https://wa.me/60123456789" target="_blank">Chat Sekarang</a></p>
+        </div>
+
+        <div class="box">
+          <strong>Lokasi & Peta</strong>
+          <p style="margin:8px 0;color:var(--muted)">Klik pautan di bawah untuk buka peta.</p>
+          <p style="margin:8px 0"><a href="https://www.google.com/maps" target="_blank">Buka Google Maps</a></p>
+
+          <strong>Borang Pesanan</strong>
+          <p style="color:var(--muted);font-size:14px;margin-top:8px">Untuk permintaan pesanan ringkas, gunakan email atau WhatsApp. Untuk borang yang lebih teratur, saya boleh tambah borang web (Google Forms) jika anda mahu.</p>
+        </div>
+      </div>
+      <div class="signature">
+        <div class="sig-line"></div>
+        <div style="color:var(--muted);font-size:13px">Sah Hardware • No. 12, Jalan Pasar • +60 12-345 6789</div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; <span id="yr"></span> Sah Hardware. Semua hak cipta terpelihara.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+
+  <!--
+    Cara guna:
+    1. Simpan fail ini sebagai 'index.html'.
+    2. Gantikan logo.png, hero.jpg, product1.jpg... dengan gambar sebenar anda atau buang atribut src jika tiada gambar.
+    3. Edit teks (alamat, nombor telefon, harga) terus dalam fail ini.
+    4. Untuk hosting percuma: guna GitHub Pages atau Netlify. (Saya boleh bantu setup jika anda mahu.)
+
+    Langkah cepat GitHub Pages:
+    - Buat repository baru di GitHub bernama 'sah-hardware'.
+    - Upload index.html dan imej kepada repo.
+    - Dalam Settings -> Pages, pilih branch 'main' dan folder '/ (root)'. Laman akan tersedia pada https://<username>.github.io/sah-hardware
+
+    Jika anda mahu, saya boleh terus customize warna, produk, atau hasilkan versi PDF/preview.
+  -->
+</body>
+</html>
